@@ -17,22 +17,22 @@ public class ProjectTaskController : Microsoft.AspNetCore.Mvc.Controller
     } 
 
     [HttpGet("Index/{projectId:int}")] 
-    public IActionResult Index(int projectId) 
+    public async Task<IActionResult> Index(int projectId) 
     { 
-        var tasks = _context.ProjectTasks 
+        var tasks = await _context.ProjectTasks 
                             .Where(t => t.ProjectId == projectId) 
-                            .ToList(); 
+                            .ToListAsync(); 
         ViewBag.ProjectId = projectId;   
         return View(tasks); 
     } 
 
     [HttpGet("Details/{id:int}")]
-    public IActionResult Details(int id) 
+    public async Task<IActionResult>Details(int id) 
     { 
-        var task = _context.ProjectTasks 
+        var task = await _context.ProjectTasks 
                         .Include(t => t.Project) // Include related project data 
 
-                        .FirstOrDefault(t => t.ProjectTaskId == id); 
+                        .FirstOrDefaultAsync(t => t.ProjectTaskId == id); 
 
  
         if (task == null) 
@@ -46,9 +46,9 @@ public class ProjectTaskController : Microsoft.AspNetCore.Mvc.Controller
  
 
     [HttpGet("Create/{projectId:int}")] 
-    public IActionResult Create(int projectId) 
+    public async Task<IActionResult> Create(int projectId) 
     { 
-        var project = _context.Projects.Find(projectId); 
+        var project = await _context.Projects.FindAsync(projectId); 
 
         if (project == null) 
         { 
@@ -78,35 +78,35 @@ public class ProjectTaskController : Microsoft.AspNetCore.Mvc.Controller
 
     [HttpPost("Create/{projectId:int}")] 
     [ValidateAntiForgeryToken] 
-    public IActionResult Create([Bind("Title", "Description", "ProjectId")] ProjectTask task) 
+    public async Task<IActionResult> Create([Bind("Title", "Description", "ProjectId")] ProjectTask task) 
 
     { 
 
         if (ModelState.IsValid) 
         { 
 
-            _context.ProjectTasks.Add(task); 
-            _context.SaveChanges(); 
+           await _context.ProjectTasks.AddAsync(task); 
+            await _context.SaveChangesAsync(); 
 
             return RedirectToAction(nameof(Index), new { projectId = task.ProjectId }); 
 
         } 
-
-        ViewBag.Projects = new SelectList(_context.Projects, "ProjectId", "Name", task.ProjectId); 
+        var projects = await _context.Projects.ToListAsync();
+        ViewBag.Projects = new SelectList(projects, "ProjectId", "Name", task.ProjectId); 
         return View(task); 
     } 
 
  
     [HttpGet("Edit/{id:int}")] 
-    public IActionResult Edit(int id) 
+    public async Task<IActionResult> Edit(int id) 
 
     { 
 
-        var task = _context.ProjectTasks 
+        var task = await _context.ProjectTasks 
 
                             .Include(t => t.Project) // Include related project data 
 
-                            .FirstOrDefault(t => t.ProjectTaskId == id); 
+                            .FirstOrDefaultAsync(t => t.ProjectTaskId == id); 
 
  
 
@@ -118,9 +118,9 @@ public class ProjectTaskController : Microsoft.AspNetCore.Mvc.Controller
 
         } 
 
- 
+        var projects = await _context.Projects.ToListAsync();
 
-        ViewBag.Projects = new SelectList(_context.Projects, "ProjectId", "Name", task.ProjectId); 
+        ViewBag.Projects = new SelectList(projects, "ProjectId", "Name", task.ProjectId); 
 
         return View(task); 
 
@@ -130,7 +130,7 @@ public class ProjectTaskController : Microsoft.AspNetCore.Mvc.Controller
 
     [HttpPost("Edit/{id:int}")] 
     [ValidateAntiForgeryToken] 
-    public IActionResult Edit(int id, [Bind("ProjectTaskId", "Title", "Description", "ProjectId")] ProjectTask task) 
+    public async Task<IActionResult> Edit(int id, [Bind("ProjectTaskId", "Title", "Description", "ProjectId")] ProjectTask task) 
 
     { 
 
@@ -150,7 +150,7 @@ public class ProjectTaskController : Microsoft.AspNetCore.Mvc.Controller
 
             _context.ProjectTasks.Update(task); 
 
-            _context.SaveChanges(); 
+           await _context.SaveChangesAsync(); 
 
             return RedirectToAction(nameof(Index), new { projectId = task.ProjectId }); 
 
@@ -167,15 +167,15 @@ public class ProjectTaskController : Microsoft.AspNetCore.Mvc.Controller
  
 
     [HttpGet("Delete/{id:int}")] 
-    public IActionResult Delete(int id) 
+    public async Task<IActionResult> Delete(int id) 
 
     { 
 
-        var task = _context.ProjectTasks 
+        var task = await _context.ProjectTasks 
 
                             .Include(t => t.Project) // Include related project data 
 
-                            .FirstOrDefault(t => t.ProjectTaskId == id); 
+                            .FirstOrDefaultAsync(t => t.ProjectTaskId == id); 
 
  
 
@@ -197,17 +197,17 @@ public class ProjectTaskController : Microsoft.AspNetCore.Mvc.Controller
 
     [HttpPost("DeleteConfirmed/{projectTaskId:int}")] 
     [ValidateAntiForgeryToken] 
-    public IActionResult DeleteConfirmed(int projectTaskId) 
+    public async Task<IActionResult> DeleteConfirmed(int projectTaskId) 
 
     { 
 
-        var task = _context.ProjectTasks.Find(projectTaskId); 
+        var task = await _context.ProjectTasks.FindAsync(projectTaskId); 
 
         if (task != null) 
         { 
             _context.ProjectTasks.Remove(task); 
 
-            _context.SaveChanges(); 
+             await _context.SaveChangesAsync(); 
 
             return RedirectToAction(nameof(Index), new { projectId = task.ProjectId }); 
 

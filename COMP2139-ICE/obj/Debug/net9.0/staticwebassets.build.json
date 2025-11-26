@@ -1,6 +1,6 @@
 {
   "Version": 1,
-  "Hash": "JA5/zARX2t7OpoypduwGVIH0E9//N2cFP7/6WI3M42Q=",
+  "Hash": "NjtPhf22m0Xrbts9aUueAkf4IBKoCaHx6tnBQicc9J0=",
   "Source": "COMP2139-ICE",
   "BasePath": "_content/COMP2139-ICE",
   "Mode": "Default",
@@ -122,12 +122,12 @@
       "OriginalItemSpec": "C:\\Users\\hunte\\Downloads\\lab8-w\\lab8-w\\COMP2139-ICE\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css.map"
     },
     {
-      "Identity": "C:\\Users\\hunte\\Downloads\\lab8-w\\lab8-w\\COMP2139-ICE\\obj\\Debug\\net9.0\\compressed\\2lpzs2ad9x-lugek5hnai.gz",
+      "Identity": "C:\\Users\\hunte\\Downloads\\lab8-w\\lab8-w\\COMP2139-ICE\\obj\\Debug\\net9.0\\compressed\\2lpzs2ad9x-y6qfkzl78y.gz",
       "SourceId": "COMP2139-ICE",
       "SourceType": "Discovered",
       "ContentRoot": "C:\\Users\\hunte\\Downloads\\lab8-w\\lab8-w\\COMP2139-ICE\\obj\\Debug\\net9.0\\compressed\\",
       "BasePath": "_content/COMP2139-ICE",
-      "RelativePath": "css/site#[.{fingerprint=lugek5hnai}]?.css.gz",
+      "RelativePath": "css/site#[.{fingerprint=y6qfkzl78y}]?.css.gz",
       "AssetKind": "All",
       "AssetMode": "All",
       "AssetRole": "Alternative",
@@ -136,8 +136,8 @@
       "RelatedAsset": "C:\\Users\\hunte\\Downloads\\lab8-w\\lab8-w\\COMP2139-ICE\\wwwroot\\css\\site.css",
       "AssetTraitName": "Content-Encoding",
       "AssetTraitValue": "gzip",
-      "Fingerprint": "q6gmzad525",
-      "Integrity": "cnac8l+68P1TRZrUyEVkzCTs+ui0xW7hn4msjCOgadQ=",
+      "Fingerprint": "2di5nxdpn6",
+      "Integrity": "Npf3cKdhEMZe/MqUqP0sVHTzlTSJIAhQeb8Wchi7xvQ=",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
       "OriginalItemSpec": "C:\\Users\\hunte\\Downloads\\lab8-w\\lab8-w\\COMP2139-ICE\\wwwroot\\css\\site.css"
@@ -561,6 +561,27 @@
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
       "OriginalItemSpec": "C:\\Users\\hunte\\Downloads\\lab8-w\\lab8-w\\COMP2139-ICE\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css.map"
+    },
+    {
+      "Identity": "C:\\Users\\hunte\\Downloads\\lab8-w\\lab8-w\\COMP2139-ICE\\obj\\Debug\\net9.0\\compressed\\gcgbshnl1y-tajg8kee3r.gz",
+      "SourceId": "COMP2139-ICE",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\hunte\\Downloads\\lab8-w\\lab8-w\\COMP2139-ICE\\obj\\Debug\\net9.0\\compressed\\",
+      "BasePath": "_content/COMP2139-ICE",
+      "RelativePath": "js/projectComments#[.{fingerprint=tajg8kee3r}]?.js.gz",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Alternative",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "C:\\Users\\hunte\\Downloads\\lab8-w\\lab8-w\\COMP2139-ICE\\wwwroot\\js\\projectComments.js",
+      "AssetTraitName": "Content-Encoding",
+      "AssetTraitValue": "gzip",
+      "Fingerprint": "h0sa3pnq3l",
+      "Integrity": "r3wd2tmfqQPDJWAXOg9xGnQMHmM3yLApsulTxbAwpkk=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "C:\\Users\\hunte\\Downloads\\lab8-w\\lab8-w\\COMP2139-ICE\\wwwroot\\js\\projectComments.js"
     },
     {
       "Identity": "C:\\Users\\hunte\\Downloads\\lab8-w\\lab8-w\\COMP2139-ICE\\obj\\Debug\\net9.0\\compressed\\ge7kn6xlc5-c2oey78nd0.gz",
@@ -1417,8 +1438,8 @@
       "RelatedAsset": "",
       "AssetTraitName": "",
       "AssetTraitValue": "",
-      "Fingerprint": "lugek5hnai",
-      "Integrity": "zeR5PHeeHbxfGkL8WV86OzdoF6UnjuCmnagaocD+cbo=",
+      "Fingerprint": "y6qfkzl78y",
+      "Integrity": "WkJQfFOBCtgxHrONP0xeTfNttjFdJzISCp5Le8JSHSY=",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
       "OriginalItemSpec": "wwwroot\\css\\site.css"
@@ -1443,6 +1464,27 @@
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
       "OriginalItemSpec": "wwwroot\\favicon.ico"
+    },
+    {
+      "Identity": "C:\\Users\\hunte\\Downloads\\lab8-w\\lab8-w\\COMP2139-ICE\\wwwroot\\js\\projectComments.js",
+      "SourceId": "COMP2139-ICE",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\hunte\\Downloads\\lab8-w\\lab8-w\\COMP2139-ICE\\wwwroot\\",
+      "BasePath": "_content/COMP2139-ICE",
+      "RelativePath": "js/projectComments#[.{fingerprint}]?.js",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "tajg8kee3r",
+      "Integrity": "tf1GmNLj/QR33X7p3yGPpjRCitkzoo1jjVom8AJkFm4=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\js\\projectComments.js"
     },
     {
       "Identity": "C:\\Users\\hunte\\Downloads\\lab8-w\\lab8-w\\COMP2139-ICE\\wwwroot\\js\\site.js",
@@ -3325,12 +3367,12 @@
     },
     {
       "Route": "css/site.css",
-      "AssetFile": "C:\\Users\\hunte\\Downloads\\lab8-w\\lab8-w\\COMP2139-ICE\\obj\\Debug\\net9.0\\compressed\\2lpzs2ad9x-lugek5hnai.gz",
+      "AssetFile": "C:\\Users\\hunte\\Downloads\\lab8-w\\lab8-w\\COMP2139-ICE\\obj\\Debug\\net9.0\\compressed\\2lpzs2ad9x-y6qfkzl78y.gz",
       "Selectors": [
         {
           "Name": "Content-Encoding",
           "Value": "gzip",
-          "Quality": "0.003194888179"
+          "Quality": "0.001436781609"
         }
       ],
       "ResponseHeaders": [
@@ -3340,15 +3382,15 @@
         },
         {
           "Name": "Content-Length",
-          "Value": "312"
+          "Value": "695"
         },
         {
           "Name": "ETag",
-          "Value": "\"cnac8l+68P1TRZrUyEVkzCTs+ui0xW7hn4msjCOgadQ=\""
+          "Value": "\"Npf3cKdhEMZe/MqUqP0sVHTzlTSJIAhQeb8Wchi7xvQ=\""
         },
         {
           "Name": "Last-Modified",
-          "Value": "Wed, 24 Sep 2025 18:09:20 GMT"
+          "Value": "Sun, 23 Nov 2025 03:42:35 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -3368,13 +3410,13 @@
         },
         {
           "Name": "ETag",
-          "Value": "W/\"zeR5PHeeHbxfGkL8WV86OzdoF6UnjuCmnagaocD+cbo=\""
+          "Value": "W/\"WkJQfFOBCtgxHrONP0xeTfNttjFdJzISCp5Le8JSHSY=\""
         }
       ],
       "EndpointProperties": [
         {
           "Name": "integrity",
-          "Value": "sha256-zeR5PHeeHbxfGkL8WV86OzdoF6UnjuCmnagaocD+cbo="
+          "Value": "sha256-WkJQfFOBCtgxHrONP0xeTfNttjFdJzISCp5Le8JSHSY="
         }
       ]
     },
@@ -3389,7 +3431,7 @@
         },
         {
           "Name": "Content-Length",
-          "Value": "637"
+          "Value": "1646"
         },
         {
           "Name": "Content-Type",
@@ -3397,11 +3439,11 @@
         },
         {
           "Name": "ETag",
-          "Value": "\"zeR5PHeeHbxfGkL8WV86OzdoF6UnjuCmnagaocD+cbo=\""
+          "Value": "\"WkJQfFOBCtgxHrONP0xeTfNttjFdJzISCp5Le8JSHSY=\""
         },
         {
           "Name": "Last-Modified",
-          "Value": "Wed, 24 Sep 2025 18:09:20 GMT"
+          "Value": "Sun, 23 Nov 2025 03:42:35 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -3411,13 +3453,13 @@
       "EndpointProperties": [
         {
           "Name": "integrity",
-          "Value": "sha256-zeR5PHeeHbxfGkL8WV86OzdoF6UnjuCmnagaocD+cbo="
+          "Value": "sha256-WkJQfFOBCtgxHrONP0xeTfNttjFdJzISCp5Le8JSHSY="
         }
       ]
     },
     {
       "Route": "css/site.css.gz",
-      "AssetFile": "C:\\Users\\hunte\\Downloads\\lab8-w\\lab8-w\\COMP2139-ICE\\obj\\Debug\\net9.0\\compressed\\2lpzs2ad9x-lugek5hnai.gz",
+      "AssetFile": "C:\\Users\\hunte\\Downloads\\lab8-w\\lab8-w\\COMP2139-ICE\\obj\\Debug\\net9.0\\compressed\\2lpzs2ad9x-y6qfkzl78y.gz",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -3426,7 +3468,7 @@
         },
         {
           "Name": "Content-Length",
-          "Value": "312"
+          "Value": "695"
         },
         {
           "Name": "Content-Type",
@@ -3434,11 +3476,11 @@
         },
         {
           "Name": "ETag",
-          "Value": "\"cnac8l+68P1TRZrUyEVkzCTs+ui0xW7hn4msjCOgadQ=\""
+          "Value": "\"Npf3cKdhEMZe/MqUqP0sVHTzlTSJIAhQeb8Wchi7xvQ=\""
         },
         {
           "Name": "Last-Modified",
-          "Value": "Wed, 24 Sep 2025 18:09:20 GMT"
+          "Value": "Sun, 23 Nov 2025 03:42:35 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -3456,18 +3498,18 @@
       "EndpointProperties": [
         {
           "Name": "integrity",
-          "Value": "sha256-cnac8l+68P1TRZrUyEVkzCTs+ui0xW7hn4msjCOgadQ="
+          "Value": "sha256-Npf3cKdhEMZe/MqUqP0sVHTzlTSJIAhQeb8Wchi7xvQ="
         }
       ]
     },
     {
-      "Route": "css/site.lugek5hnai.css",
-      "AssetFile": "C:\\Users\\hunte\\Downloads\\lab8-w\\lab8-w\\COMP2139-ICE\\obj\\Debug\\net9.0\\compressed\\2lpzs2ad9x-lugek5hnai.gz",
+      "Route": "css/site.y6qfkzl78y.css",
+      "AssetFile": "C:\\Users\\hunte\\Downloads\\lab8-w\\lab8-w\\COMP2139-ICE\\obj\\Debug\\net9.0\\compressed\\2lpzs2ad9x-y6qfkzl78y.gz",
       "Selectors": [
         {
           "Name": "Content-Encoding",
           "Value": "gzip",
-          "Quality": "0.003194888179"
+          "Quality": "0.001436781609"
         }
       ],
       "ResponseHeaders": [
@@ -3477,15 +3519,15 @@
         },
         {
           "Name": "Content-Length",
-          "Value": "312"
+          "Value": "695"
         },
         {
           "Name": "ETag",
-          "Value": "\"cnac8l+68P1TRZrUyEVkzCTs+ui0xW7hn4msjCOgadQ=\""
+          "Value": "\"Npf3cKdhEMZe/MqUqP0sVHTzlTSJIAhQeb8Wchi7xvQ=\""
         },
         {
           "Name": "Last-Modified",
-          "Value": "Wed, 24 Sep 2025 18:09:20 GMT"
+          "Value": "Sun, 23 Nov 2025 03:42:35 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -3505,13 +3547,13 @@
         },
         {
           "Name": "ETag",
-          "Value": "W/\"zeR5PHeeHbxfGkL8WV86OzdoF6UnjuCmnagaocD+cbo=\""
+          "Value": "W/\"WkJQfFOBCtgxHrONP0xeTfNttjFdJzISCp5Le8JSHSY=\""
         }
       ],
       "EndpointProperties": [
         {
           "Name": "fingerprint",
-          "Value": "lugek5hnai"
+          "Value": "y6qfkzl78y"
         },
         {
           "Name": "label",
@@ -3519,12 +3561,12 @@
         },
         {
           "Name": "integrity",
-          "Value": "sha256-zeR5PHeeHbxfGkL8WV86OzdoF6UnjuCmnagaocD+cbo="
+          "Value": "sha256-WkJQfFOBCtgxHrONP0xeTfNttjFdJzISCp5Le8JSHSY="
         }
       ]
     },
     {
-      "Route": "css/site.lugek5hnai.css",
+      "Route": "css/site.y6qfkzl78y.css",
       "AssetFile": "C:\\Users\\hunte\\Downloads\\lab8-w\\lab8-w\\COMP2139-ICE\\wwwroot\\css\\site.css",
       "Selectors": [],
       "ResponseHeaders": [
@@ -3534,7 +3576,7 @@
         },
         {
           "Name": "Content-Length",
-          "Value": "637"
+          "Value": "1646"
         },
         {
           "Name": "Content-Type",
@@ -3542,11 +3584,11 @@
         },
         {
           "Name": "ETag",
-          "Value": "\"zeR5PHeeHbxfGkL8WV86OzdoF6UnjuCmnagaocD+cbo=\""
+          "Value": "\"WkJQfFOBCtgxHrONP0xeTfNttjFdJzISCp5Le8JSHSY=\""
         },
         {
           "Name": "Last-Modified",
-          "Value": "Wed, 24 Sep 2025 18:09:20 GMT"
+          "Value": "Sun, 23 Nov 2025 03:42:35 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -3556,7 +3598,7 @@
       "EndpointProperties": [
         {
           "Name": "fingerprint",
-          "Value": "lugek5hnai"
+          "Value": "y6qfkzl78y"
         },
         {
           "Name": "label",
@@ -3564,13 +3606,13 @@
         },
         {
           "Name": "integrity",
-          "Value": "sha256-zeR5PHeeHbxfGkL8WV86OzdoF6UnjuCmnagaocD+cbo="
+          "Value": "sha256-WkJQfFOBCtgxHrONP0xeTfNttjFdJzISCp5Le8JSHSY="
         }
       ]
     },
     {
-      "Route": "css/site.lugek5hnai.css.gz",
-      "AssetFile": "C:\\Users\\hunte\\Downloads\\lab8-w\\lab8-w\\COMP2139-ICE\\obj\\Debug\\net9.0\\compressed\\2lpzs2ad9x-lugek5hnai.gz",
+      "Route": "css/site.y6qfkzl78y.css.gz",
+      "AssetFile": "C:\\Users\\hunte\\Downloads\\lab8-w\\lab8-w\\COMP2139-ICE\\obj\\Debug\\net9.0\\compressed\\2lpzs2ad9x-y6qfkzl78y.gz",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -3579,7 +3621,7 @@
         },
         {
           "Name": "Content-Length",
-          "Value": "312"
+          "Value": "695"
         },
         {
           "Name": "Content-Type",
@@ -3587,11 +3629,11 @@
         },
         {
           "Name": "ETag",
-          "Value": "\"cnac8l+68P1TRZrUyEVkzCTs+ui0xW7hn4msjCOgadQ=\""
+          "Value": "\"Npf3cKdhEMZe/MqUqP0sVHTzlTSJIAhQeb8Wchi7xvQ=\""
         },
         {
           "Name": "Last-Modified",
-          "Value": "Wed, 24 Sep 2025 18:09:20 GMT"
+          "Value": "Sun, 23 Nov 2025 03:42:35 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -3609,7 +3651,7 @@
       "EndpointProperties": [
         {
           "Name": "fingerprint",
-          "Value": "lugek5hnai"
+          "Value": "y6qfkzl78y"
         },
         {
           "Name": "label",
@@ -3617,7 +3659,7 @@
         },
         {
           "Name": "integrity",
-          "Value": "sha256-cnac8l+68P1TRZrUyEVkzCTs+ui0xW7hn4msjCOgadQ="
+          "Value": "sha256-Npf3cKdhEMZe/MqUqP0sVHTzlTSJIAhQeb8Wchi7xvQ="
         }
       ]
     },
@@ -3916,6 +3958,304 @@
         {
           "Name": "integrity",
           "Value": "sha256-wfFuuYm+Lh6RbCeeiUqxw334b/hIOkp5j9eokGUM1Y0="
+        }
+      ]
+    },
+    {
+      "Route": "js/projectComments.js",
+      "AssetFile": "C:\\Users\\hunte\\Downloads\\lab8-w\\lab8-w\\COMP2139-ICE\\obj\\Debug\\net9.0\\compressed\\gcgbshnl1y-tajg8kee3r.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.001404494382"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "711"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"r3wd2tmfqQPDJWAXOg9xGnQMHmM3yLApsulTxbAwpkk=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 26 Nov 2025 07:44:23 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"tf1GmNLj/QR33X7p3yGPpjRCitkzoo1jjVom8AJkFm4=\""
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-tf1GmNLj/QR33X7p3yGPpjRCitkzoo1jjVom8AJkFm4="
+        }
+      ]
+    },
+    {
+      "Route": "js/projectComments.js",
+      "AssetFile": "C:\\Users\\hunte\\Downloads\\lab8-w\\lab8-w\\COMP2139-ICE\\wwwroot\\js\\projectComments.js",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "1903"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"tf1GmNLj/QR33X7p3yGPpjRCitkzoo1jjVom8AJkFm4=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 26 Nov 2025 07:44:23 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-tf1GmNLj/QR33X7p3yGPpjRCitkzoo1jjVom8AJkFm4="
+        }
+      ]
+    },
+    {
+      "Route": "js/projectComments.js.gz",
+      "AssetFile": "C:\\Users\\hunte\\Downloads\\lab8-w\\lab8-w\\COMP2139-ICE\\obj\\Debug\\net9.0\\compressed\\gcgbshnl1y-tajg8kee3r.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "711"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"r3wd2tmfqQPDJWAXOg9xGnQMHmM3yLApsulTxbAwpkk=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 26 Nov 2025 07:44:23 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-r3wd2tmfqQPDJWAXOg9xGnQMHmM3yLApsulTxbAwpkk="
+        }
+      ]
+    },
+    {
+      "Route": "js/projectComments.tajg8kee3r.js",
+      "AssetFile": "C:\\Users\\hunte\\Downloads\\lab8-w\\lab8-w\\COMP2139-ICE\\obj\\Debug\\net9.0\\compressed\\gcgbshnl1y-tajg8kee3r.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.001404494382"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "711"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"r3wd2tmfqQPDJWAXOg9xGnQMHmM3yLApsulTxbAwpkk=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 26 Nov 2025 07:44:23 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"tf1GmNLj/QR33X7p3yGPpjRCitkzoo1jjVom8AJkFm4=\""
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "tajg8kee3r"
+        },
+        {
+          "Name": "label",
+          "Value": "js/projectComments.js"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-tf1GmNLj/QR33X7p3yGPpjRCitkzoo1jjVom8AJkFm4="
+        }
+      ]
+    },
+    {
+      "Route": "js/projectComments.tajg8kee3r.js",
+      "AssetFile": "C:\\Users\\hunte\\Downloads\\lab8-w\\lab8-w\\COMP2139-ICE\\wwwroot\\js\\projectComments.js",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "1903"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"tf1GmNLj/QR33X7p3yGPpjRCitkzoo1jjVom8AJkFm4=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 26 Nov 2025 07:44:23 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "tajg8kee3r"
+        },
+        {
+          "Name": "label",
+          "Value": "js/projectComments.js"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-tf1GmNLj/QR33X7p3yGPpjRCitkzoo1jjVom8AJkFm4="
+        }
+      ]
+    },
+    {
+      "Route": "js/projectComments.tajg8kee3r.js.gz",
+      "AssetFile": "C:\\Users\\hunte\\Downloads\\lab8-w\\lab8-w\\COMP2139-ICE\\obj\\Debug\\net9.0\\compressed\\gcgbshnl1y-tajg8kee3r.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "711"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"r3wd2tmfqQPDJWAXOg9xGnQMHmM3yLApsulTxbAwpkk=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 26 Nov 2025 07:44:23 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "tajg8kee3r"
+        },
+        {
+          "Name": "label",
+          "Value": "js/projectComments.js.gz"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-r3wd2tmfqQPDJWAXOg9xGnQMHmM3yLApsulTxbAwpkk="
         }
       ]
     },

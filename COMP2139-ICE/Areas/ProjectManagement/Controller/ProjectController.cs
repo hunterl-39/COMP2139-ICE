@@ -73,11 +73,11 @@ public IActionResult Create(Project project)
     } 
         
     [HttpGet("Details/{id:int}")]
-    public IActionResult Details(int id) 
+    public async Task<IActionResult> Details(int id) 
     { /*
       var project = new Project{ ProjectId = id, Name = "Project " + id, Description = "Details of Project " + id};
         */
-        var project = _context.Projects.FirstOrDefault(p=> p.ProjectId == id);
+        var project = await _context.Projects.FirstOrDefaultAsync(p=> p.ProjectId == id);
         if (project == null)
         {
             return NotFound();
@@ -86,9 +86,9 @@ public IActionResult Create(Project project)
     }
 
     [HttpGet("Edit/{id:int}")]
-    public IActionResult Edit(int id)
+    public async Task<IActionResult> Edit(int id)
     {
-        var project = _context.Projects.Find(id);
+        var project = await _context.Projects.FindAsync(id);
         if (project == null)
         {
             return NotFound();
@@ -100,7 +100,7 @@ public IActionResult Create(Project project)
     //Lab4 - Part3 - #2 
     [HttpPost("Edit/{id:int}")]
     [ValidateAntiForgeryToken]
-    public IActionResult Edit(int id, [Bind("ProjectId","Name","Description")] Project project) 
+    public async Task<IActionResult> Edit(int id, [Bind("ProjectId","Name","Description")] Project project) 
     { 
         if (id != project.ProjectId) 
         { 
@@ -111,11 +111,11 @@ public IActionResult Create(Project project)
             try 
             { 
                 _context.Projects.Update(project); 
-                _context.SaveChanges(); 
+                await _context.SaveChangesAsync(); 
             } 
             catch (DbUpdateConcurrencyException) 
             { 
-                if (!ProjectExists(project.ProjectId)) 
+                if (!await ProjectExists(project.ProjectId)) 
                 { 
                     return NotFound(); 
                 } 
@@ -129,15 +129,15 @@ public IActionResult Create(Project project)
         return View(project); 
     } 
 
-    private bool ProjectExists(int id) 
+    private async Task<bool> ProjectExists(int id) 
     { 
         return _context.Projects.Any(e => e.ProjectId == id); 
     }
 
     [HttpGet("Delete/{id:int}")]
-    public IActionResult Delete(int id)
+    public async Task<IActionResult> Delete(int id)
     {
-        var project = _context.Projects.FirstOrDefault(p => p.ProjectId == id);
+        var project = await _context.Projects.FirstOrDefaultAsync(p => p.ProjectId == id);
         if (project == null)
         {
             return NotFound();
@@ -147,9 +147,9 @@ public IActionResult Create(Project project)
     
     [HttpPost("DeleteConfirmed/{id:int}")]
     [ValidateAntiForgeryToken]
-    public IActionResult DeleteConfirmed(int id)
+    public async Task<IActionResult> DeleteConfirmed(int id)
     {
-        var project = _context.Projects.Find(id);
+        var project = await _context.Projects.FindAsync(id);
         if (project != null)
         {
             _context.Projects.Remove(project);
